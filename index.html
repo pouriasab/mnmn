@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VISION | Sidebar Nav</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sidebar Navigation -->
+  <aside id="sidebar" aria-label="Primary Navigation">
+    <div class="logo" tabindex="0">VISION</div>
+    <div class="search-container">
+      <input type="search" id="sidebar-search" aria-label="Search navigation menu" placeholder="Search..." autocomplete="off" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" class="active" aria-current="page" data-tooltip="Home" data-icon="🏠"><span class="icon"></span><span class="nav-text">Home</span></a></li>
+        <li><a href="about.html" data-tooltip="About" data-icon="ℹ️"><span class="icon"></span><span class="nav-text">About</span></a></li>
+        <li><a href="#" data-tooltip="Services" data-icon="🛠️"><span class="icon"></span><span class="nav-text">Services</span></a></li>
+        <li><a href="#" data-tooltip="Portfolio" data-icon="📁"><span class="icon"></span><span class="nav-text">Portfolio</span></a></li>
+        <li><a href="#" data-tooltip="Blog" data-icon="📝"><span class="icon"></span><span class="nav-text">Blog</span></a></li>
+        <li><a href="#" data-tooltip="Contact" data-icon="✉️"><span class="icon"></span><span class="nav-text">Contact</span></a></li>
+      </ul>
+    </nav>
+    <button id="burger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+      <span></span><span></span><span></span>
+    </button>
+  </aside>
+
+  <!-- Sections -->
+  <main>
+    <section class="section-one active">
+      <div class="section-content">
+        <div class="note">
+         <h1><span class="highlight-web">Web Development</span></h1>
+          <p>Web design creates beautiful, user-friendly websites. Combining both creates professional, modern websites.</p>
+          <a href="#" class="btn-services btn-one">Explore Services</a>
+        </div>
+        <div class="note-image">
+          <img src="images/main.png" alt="Web Design Illustration" class="rotating-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-two">
+      <div class="section-content">
+        <div class="note">
+          <h1><span class="highlight">VISION</span> your future</h1>
+          <p>Combining both creates professional, modern websites. Web design creates beautiful, user-friendly websites.</p>
+          <a href="#" class="btn-services btn-two">Explore Services</a>
+        </div>
+        <div class="note-image">
+          <img src="images/x.png" alt="Web Design Illustration" class="rotating-img">
+        </div>
+      </div>
+    </section>
+
+    <section class="section-three">
+      <div class="section-content">
+        <div class="note">
+          <h1>Creative <span class="highlight-alt">IDEAS</span> & Innovation</h1>
+          <p>Innovation drives growth and new solutions. Creative thinking shapes modern experiences.</p>
+          <a href="#" class="btn-services btn-three">Explore Services</a>
+        </div>
+        <div class="note-image">
+          <img src="images/klipartz.com(5).png" alt="Creative Illustration" class="rotating-img">
+        </div>
+      </div>
+    </section>
+
+    <div id="scroll-track" aria-hidden="true"></div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-marquee">
+      <div class="footer-track">
+        <a href="#services">Explore our services!</a>
+        <a href="#services">Check out our latest updates.</a>
+        <a href="#services">Don’t miss our special offers.</a>
+        <a href="#services">Contact us anytime for support.</a>
+        <a href="#services">Follow us on social media.</a>
+
+        <a href="#services">Explore our services!</a>
+        <a href="#services">Check out our latest updates.</a>
+        <a href="#services">Don’t miss our special offers.</a>
+        <a href="#services">Contact us anytime for support.</a>
+        <a href="#services">Follow us on social media.</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

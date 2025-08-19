@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VISION | About</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Sidebar Navigation (same as homepage) -->
+  <aside id="sidebar" aria-label="Primary Navigation">
+    <div class="logo" tabindex="0">VISION</div>
+    <div class="search-container">
+      <input type="search" id="sidebar-search" aria-label="Search navigation menu" placeholder="Search..." autocomplete="off" />
+    </div>
+    <nav>
+      <ul>
+        <li><a href="index.html" data-tooltip="Home" data-icon="🏠"><span class="icon"></span><span class="nav-text">Home</span></a></li>
+        <li><a href="about.html" class="active" aria-current="page" data-tooltip="About" data-icon="ℹ️"><span class="icon"></span><span class="nav-text">About</span></a></li>
+        <li><a href="#" data-tooltip="Services" data-icon="🛠️"><span class="icon"></span><span class="nav-text">Services</span></a></li>
+        <li><a href="#" data-tooltip="Portfolio" data-icon="📁"><span class="icon"></span><span class="nav-text">Portfolio</span></a></li>
+        <li><a href="#" data-tooltip="Blog" data-icon="📝"><span class="icon"></span><span class="nav-text">Blog</span></a></li>
+        <li><a href="#" data-tooltip="Contact" data-icon="✉️"><span class="icon"></span><span class="nav-text">Contact</span></a></li>
+      </ul>
+    </nav>
+    <button id="burger-btn" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="sidebar">
+      <span></span><span></span><span></span>
+    </button>
+  </aside>
+
+  <!-- Main content -->
+  <main>
+    <div id="scroll-track" aria-hidden="true"></div>
+  </main>
+  <footer class="footer">
+  <div class="footer-marquee">
+    <div class="footer-track">
+      <a href="#services">  Explore our services!</a>
+      <a href="#services">  Check out our latest updates.</a>
+      <a href="#services">  Don’t miss our special offers.</a>
+      <a href="#services">  Contact us anytime for support.</a>
+      <a href="#services">  Follow us on social media.</a>
+
+      <!-- Duplicate for seamless loop -->
+      <a href="#services">  Explore our services!</a>
+      <a href="#services">  Check out our latest updates.</a>
+      <a href="#services">  Don’t miss our special offers.</a>
+      <a href="#services">  Contact us anytime for support.</a>
+      <a href="#services">  Follow us on social media.</a>
+    </div>
+  </div>
+</footer>
+  
+
+  <script src="script.js"></script>
+  <script>
+    // Set theme color based on query string
+    document.addEventListener('DOMContentLoaded', () => {
+      const root = document.documentElement;
+      const urlParams = new URLSearchParams(window.location.search);
+      const theme = urlParams.get('theme') || '1';
+
+      const colors = {
+        1: { primary: '#000000ff', bgStart: '#56e66e', bgEnd: '#ffffffff' },
+        2: { primary: '#000000ff', bgStart: '#f2ff00a2', bgEnd: '#ffffffff' },
+        3: { primary: '#000000ff', bgStart: '#05d1f9aa', bgEnd: '#ffffffff' },
+      };
+
+      const c = colors[theme] || colors[1];
+      root.style.setProperty('--color-primary', c.primary);
+      root.style.setProperty('--color-secondary', c.primary);
+      document.body.style.background = `linear-gradient(to left, ${c.bgStart} 0%, ${c.bgEnd} 100%)`;
+    });
+  </script>
+</body>
+</html>
